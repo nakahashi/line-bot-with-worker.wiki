@@ -1,1 +1,1 @@
-Welcome to the line-bot-with-worker wiki!
+[テンプレートから作成したリポジトリを、本家リポジトリに追従する | oikawa.dev](https://oikawa.dev/blog/20230109_github-follow-tcraeted-template-repository)
